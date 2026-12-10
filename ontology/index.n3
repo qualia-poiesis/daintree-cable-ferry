@@ -1,0 +1,6 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/daintree-cable-ferry> a poiesis:EngineeredArtefact ;
+    dct:title "Daintree cable ferry" ;
+    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/daintree-cable-ferry#artefact> .

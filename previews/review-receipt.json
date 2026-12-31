@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 51968,
-    "path": "\\\\?\\C:\\github\\poiesis\\daintree-cable-ferry\\dist\\daintree-cable-ferry.10d",
+    "path": "\\/?/<workspace>/poiesis/daintree-cable-ferry/dist/daintree-cable-ferry.10d",
     "sha256": "1b4210ac56020a5185d46647fc72a1e7aff8878abe2f089edf949eee5f12fedd"
   },
   "textures": {

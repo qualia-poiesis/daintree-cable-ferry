@@ -1,6 +1,18 @@
-@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-<https://qualia.poiesis.org/entities/daintree-cable-ferry> a poiesis:EngineeredArtefact ;
-    dct:title "Daintree cable ferry" ;
-    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/daintree-cable-ferry#artefact> .
+<https://ns.civics.au/entities/daintree-cable-ferry> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Daintree River Cable Ferry" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetClass "vessel" ;
+    qualia:humanReviewStatus "PENDING_HUMAN_REVIEW" ;
+    qualia:stratumL0 "hull_keel_draft_and_ramp_contact_m64" ;
+    qualia:stratumL1 "skl2_loading_ramps_and_winch_sheave_tree" ;
+    qualia:stratumL2 "hydrostatic_buoyancy_heave_and_wake_drag" ;
+    qualia:stratumL3 "marine_steel_non_skid_deck_wire_rope" ;
+    qualia:stratumL4 "deck_drainage_and_riverine_spill_containment" ;
+    qualia:stratumL5 "river_bank_abutment_and_vehicle_lane_sockets" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_pbr_and_haul_drive_emf" .

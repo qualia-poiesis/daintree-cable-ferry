@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/daintree-cable-ferry",
+  "@id": "https://ns.civics.au/entities/daintree-cable-ferry",
   "slug": "daintree-cable-ferry",
   "title": "Daintree cable ferry",
   "source_repo": "poiesis",

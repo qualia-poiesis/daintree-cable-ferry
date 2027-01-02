@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 53.98102569580078,
     "screen_space_ao_available": true,
@@ -52,24 +52,29 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 2528,
-    "vertex_count": 1296,
+    "triangle_count": 2624,
+    "vertex_count": 1344,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 51968,
-    "path": "\\/?/<workspace>/poiesis/daintree-cable-ferry/dist/daintree-cable-ferry.10d",
-    "sha256": "1b4210ac56020a5185d46647fc72a1e7aff8878abe2f089edf949eee5f12fedd"
+    "bytes": 55040,
+    "path": "\\\\?\\C:\\github\\poiesis\\daintree-cable-ferry\\dist\\daintree-cable-ferry.10d",
+    "sha256": "e384794572d497c91fc1a2d9f6ecba1113b7d5cc971f9ca6b7210831b3b10994"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/daintree-cable-ferry.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\daintree-cable-ferry\\dist\\daintree-cable-ferry.hmc",
+    "hmc_sha256": "128648aae97bb7ea401bff1e65d8ee0e541b6d469386c58bbf63a1410276e4d3",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 202203,
+      "bytes": 681543,
       "camera_distance_applied": 53.98102569580078,
       "camera_distance_requested": 53.98102569580078,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "80f53b5cc7977656223fb08ebbfe775025bb82a41c017b0335f7132ba796258d",
-      "width": 2048
+      "height": 768,
+      "sha256": "852e9f5fee42482de3b7d8dba87bdc247c4db4cc0f380d2337acc6887a210e86",
+      "width": 768
     },
     {
-      "bytes": 169767,
+      "bytes": 669773,
       "camera_distance_applied": 53.98102569580078,
       "camera_distance_requested": 53.98102569580078,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "ffa1f63cf7a32372cd9f8fe1a70b6106ddfc962a5d931744d6a56c616e199b8f",
-      "width": 2048
+      "height": 768,
+      "sha256": "d0f2a8ac218e4a98900e3c8f066af0be9f32887bded7916f9c1359255852d5b2",
+      "width": 768
     },
     {
-      "bytes": 137641,
+      "bytes": 670651,
       "camera_distance_applied": 53.98102569580078,
       "camera_distance_requested": 53.98102569580078,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "1ef3177ecc2202a18158206ce49cfa6df62d8227fd85ed7ccc74a3a370a2d2aa",
-      "width": 2048
+      "height": 768,
+      "sha256": "e7ccadacbd2f8d80c87d450b622421d09bba1037fda28aacf1958e19604d7953",
+      "width": 768
     }
   ]
 }

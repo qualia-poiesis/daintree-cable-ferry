@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 55040,
-    "path": "\\\\?\\C:\\github\\poiesis\\daintree-cable-ferry\\dist\\daintree-cable-ferry.10d",
+    "path": "daintree-cable-ferry/dist/daintree-cable-ferry.10d",
     "sha256": "e384794572d497c91fc1a2d9f6ecba1113b7d5cc971f9ca6b7210831b3b10994"
   },
   "textures": {
     "asset_key": "outputs/daintree-cable-ferry.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\daintree-cable-ferry\\dist\\daintree-cable-ferry.hmc",
+    "hmc_path": "daintree-cable-ferry/dist/daintree-cable-ferry.hmc",
     "hmc_sha256": "128648aae97bb7ea401bff1e65d8ee0e541b6d469386c58bbf63a1410276e4d3",
     "requested": 0,
     "resident": 0
